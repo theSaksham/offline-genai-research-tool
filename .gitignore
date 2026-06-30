@@ -1,0 +1,27 @@
+# Environment
+.env
+pgdata/
+
+# Large data files
+raw_data/*.tsv
+data/training/*.json
+data/cache/
+
+# Models (Big files)
+models/tinyllama-protein-merged/
+models/tinyllama-protein-finetuned/
+*.safetensors
+
+# Logs
+logs/*.log
+logs/*.jsonl
+
+# Python
+scripts/__pycache__/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Conda
+*.tgz
+training_data.zip

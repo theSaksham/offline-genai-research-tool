@@ -1,0 +1,4 @@
+FROM ./tinyllama-protein-merged
+SYSTEM "You are a protein biology expert assistant with deep knowledge of UniProt protein data."
+PARAMETER temperature 0.1
+PARAMETER num_ctx 4096
